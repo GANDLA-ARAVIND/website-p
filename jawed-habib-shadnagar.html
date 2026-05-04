@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jawed Habib Hair, Beauty and Makeup Unisex Salon in Shadnagar. Premium haircuts, bridal makeup, facials, grooming, and appointments on WhatsApp.">
+<title>Jawed Habib Salon - Shadnagar | Hair, Beauty and Makeup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0a0a;
+    --surface: #141111;
+    --surface-2: #1d1717;
+    --surface-3: #241b1b;
+    --brand: #c62828;
+    --brand-strong: #8f1616;
+    --accent: #e6c27a;
+    --accent-soft: rgba(230, 194, 122, 0.16);
+    --text: #fbf7f2;
+    --muted: #c7bdb5;
+    --muted-2: #998d85;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(230, 194, 122, 0.24);
+    --wa: #25d366;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.45);
+    --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.28);
+    --container: 1180px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html {
+    scroll-behavior: smooth;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  body {
+    font-family: "Montserrat", sans-serif;
+    background:
+      radial-gradient(circle at top left, rgba(198, 40, 40, 0.18), transparent 32%),
+      radial-gradient(circle at top right, rgba(230, 194, 122, 0.08), transparent 28%),
+      linear-gradient(180deg, #0b0a0a 0%, #100d0d 100%);
+    color: var(--text);
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+    padding-bottom: 78px;
+  }
+  img { display: block; width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button, input, select { font: inherit; }
+  button { border: 0; background: none; }
+  section { padding: 4.5rem 1.2rem; }
+  .section-inner { max-width: var(--container); margin: 0 auto; }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .eyebrow::before {
+    content: "";
+    width: 34px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--brand), var(--accent));
+  }
+  .section-title {
+    margin-top: 0.9rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(2.4rem, 8vw, 4.4rem);
+    letter-spacing: 0.04em;
+    line-height: 0.95;
+  }
+  .section-title span { color: var(--brand); }
+  .section-copy {
+    margin-top: 1rem;
+    max-width: 610px;
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 0.98rem;
+  }
+  .glass {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.015));
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+    backdrop-filter: blur(12px);
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0.48rem 0.9rem;
+    max-width: 100%;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: rgba(230, 194, 122, 0.08);
+    color: var(--accent);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  ::-webkit-scrollbar { width: 7px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--brand), var(--accent));
+    border-radius: 999px;
+  }
+
+  header {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 120;
+    padding: 0 1rem;
+    transition: background 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
+  }
+  header.scrolled {
+    background: rgba(10, 9, 9, 0.84);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+  }
+  .header-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    min-height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-width: 0;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-width: 0;
+  }
+  .logo-mark {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: #c90f2f;
+    box-shadow: 0 12px 28px rgba(198, 40, 40, 0.28);
+  }
+  .logo-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .logo-copy {
+    line-height: 1.05;
+    font-size: 0.92rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    min-width: 0;
+  }
+  .logo-copy span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.69rem;
+    letter-spacing: 0.2em;
+    margin-top: 0.2rem;
+  }
+  .desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .desktop-nav a,
+  .mobile-nav a {
+    position: relative;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.25s ease;
+  }
+  .desktop-nav a::after,
+  .mobile-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.45rem;
+    width: 100%;
+    height: 2px;
+    transform: scaleX(0);
+    transform-origin: left;
+    background: linear-gradient(90deg, var(--brand), var(--accent));
+    transition: transform 0.25s ease;
+  }
+  .desktop-nav a:hover,
+  .desktop-nav a:focus-visible,
+  .mobile-nav a:hover,
+  .mobile-nav a:focus-visible {
+    color: var(--text);
+  }
+  .desktop-nav a:hover::after,
+  .desktop-nav a:focus-visible::after,
+  .mobile-nav a:hover::after,
+  .mobile-nav a:focus-visible::after {
+    transform: scaleX(1);
+  }
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .header-cta,
+  .hero-primary,
+  .form-button,
+  .cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0.95rem 1.45rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--brand), var(--brand-strong));
+    color: var(--text);
+    font-size: 0.86rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    box-shadow: 0 16px 34px rgba(143, 22, 22, 0.34);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+  }
+  .header-cta:hover,
+  .hero-primary:hover,
+  .form-button:hover,
+  .cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 20px 40px rgba(143, 22, 22, 0.42);
+    filter: saturate(1.08);
+  }
+  .header-cta { display: none; }
+  .mobile-toggle {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    color: var(--text);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+  .mobile-toggle:hover { background: rgba(255, 255, 255, 0.04); border-color: var(--line-strong); }
+  .mobile-toggle span,
+  .mobile-toggle span::before,
+  .mobile-toggle span::after {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 999px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    content: "";
+  }
+  .mobile-toggle span::before { transform: translateY(-6px); }
+  .mobile-toggle span::after { transform: translateY(4px); }
+  .mobile-toggle.active span { background: transparent; }
+  .mobile-toggle.active span::before { transform: translateY(0) rotate(45deg); }
+  .mobile-toggle.active span::after { transform: translateY(-2px) rotate(-45deg); }
+  .mobile-menu {
+    position: fixed;
+    inset: 74px 0 auto 0;
+    z-index: 115;
+    padding: 0 1rem 1rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px);
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
+  }
+  .mobile-menu.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .mobile-menu-panel {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 1.1rem;
+    border-radius: 22px;
+  }
+  .mobile-nav {
+    display: grid;
+    gap: 1rem;
+  }
+  .mobile-nav a::after { bottom: -0.18rem; }
+
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    padding: 7.4rem 1.2rem 3rem;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(115deg, rgba(11, 10, 10, 0.92) 14%, rgba(11, 10, 10, 0.54) 50%, rgba(11, 10, 10, 0.92) 100%),
+      url("hero-salon.jpg") center/cover no-repeat;
+    transform: scale(1.04);
+    animation: heroFloat 16s ease-in-out infinite alternate;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: auto -18% -15% auto;
+    width: min(52vw, 540px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(198, 40, 40, 0.38), transparent 68%);
+    filter: blur(20px);
+  }
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container);
+    margin: 0 auto;
+    display: grid;
+    gap: 2rem;
+    align-items: end;
+    min-width: 0;
+  }
+  .hero-copy {
+    max-width: 720px;
+    min-width: 0;
+    animation: fadeUp 0.9s ease both;
+  }
+  .hero-title {
+    margin-top: 1.2rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(3rem, 13vw, 7rem);
+    line-height: 0.92;
+    letter-spacing: 0.05em;
+    text-wrap: balance;
+  }
+  .hero-title span {
+    display: inline-block;
+    color: var(--accent);
+  }
+  .hero-text {
+    margin-top: 1.1rem;
+    max-width: 620px;
+    color: var(--muted);
+    font-size: clamp(0.98rem, 2.9vw, 1.08rem);
+    line-height: 1.85;
+  }
+  .hero-actions {
+    margin-top: 1.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+  .hero-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 0.95rem 1.4rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  }
+  .hero-secondary:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    background: rgba(230, 194, 122, 0.08);
+  }
+  .hero-card {
+    position: relative;
+    max-width: 380px;
+    width: 100%;
+    justify-self: start;
+    padding: 1.3rem;
+    border-radius: 24px;
+    animation: fadeUp 0.9s 0.18s ease both;
+  }
+  .hero-card h3 {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .hero-card p {
+    margin-top: 0.7rem;
+    color: var(--muted);
+    line-height: 1.75;
+    font-size: 0.92rem;
+  }
+  .hero-card-grid {
+    margin-top: 1.1rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+  }
+  .hero-stat {
+    padding: 0.8rem 0.7rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+  }
+  .hero-stat strong {
+    display: block;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.65rem;
+    color: var(--text);
+    letter-spacing: 0.06em;
+  }
+  .hero-stat span {
+    display: block;
+    margin-top: 0.2rem;
+    color: var(--muted-2);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+  }
+  .scroll-cue {
+    position: absolute;
+    left: 50%;
+    bottom: 1.45rem;
+    transform: translateX(-50%);
+    z-index: 1;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(255, 255, 255, 0.54);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    animation: bounce 2s infinite;
+  }
+  .scroll-cue::before {
+    content: "";
+    width: 1px;
+    height: 38px;
+    background: linear-gradient(180deg, transparent, var(--accent));
+  }
+
+  .quick-strip {
+    padding: 0 1.2rem;
+    margin-top: -1.7rem;
+    position: relative;
+    z-index: 3;
+  }
+  .quick-strip-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    border-radius: 28px;
+    padding: 1rem;
+    display: grid;
+    gap: 0.9rem;
+    min-width: 0;
+  }
+  .quick-card {
+    padding: 1rem 1.05rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+  }
+  .quick-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--line-strong);
+    background: rgba(255, 255, 255, 0.06);
+  }
+  .quick-card strong {
+    display: block;
+    font-size: 0.82rem;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .quick-card span {
+    display: block;
+    margin-top: 0.45rem;
+    color: var(--muted);
+    line-height: 1.6;
+    font-size: 0.9rem;
+  }
+
+  .about { background: linear-gradient(180deg, rgba(20, 17, 17, 0.86), rgba(17, 14, 14, 1)); }
+  .about-grid {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+    min-width: 0;
+  }
+  .about-visual {
+    position: relative;
+  }
+  .about-image {
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--line);
+  }
+  .about-image img {
+    aspect-ratio: 5 / 6;
+    object-fit: cover;
+    transition: transform 0.65s ease;
+  }
+  .about-visual:hover .about-image img { transform: scale(1.05); }
+  .about-badge {
+    position: absolute;
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    padding: 1rem 1.05rem;
+    border-radius: 18px;
+  }
+  .about-badge strong {
+    display: block;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+    color: var(--accent);
+  }
+  .about-badge span {
+    margin-top: 0.2rem;
+    display: block;
+    color: var(--muted);
+    line-height: 1.6;
+    font-size: 0.88rem;
+  }
+  .about-points {
+    margin-top: 1.6rem;
+    display: grid;
+    gap: 0.95rem;
+  }
+  .about-point {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.9rem;
+    align-items: start;
+    padding: 1rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid var(--line);
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+  .about-point:hover {
+    transform: translateX(4px);
+    border-color: var(--line-strong);
+  }
+  .about-point-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, rgba(198, 40, 40, 0.16), rgba(230, 194, 122, 0.12));
+    color: var(--accent);
+    font-size: 1.1rem;
+  }
+  .about-point strong {
+    display: block;
+    font-size: 0.96rem;
+    margin-bottom: 0.35rem;
+  }
+  .about-point span {
+    display: block;
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 0.9rem;
+  }
+
+  .signature {
+    background: var(--bg);
+  }
+  .signature-grid {
+    margin-top: 2rem;
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+  .signature-card {
+    position: relative;
+    overflow: hidden;
+    padding: 1.4rem;
+    border-radius: 24px;
+    transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+  }
+  .signature-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(145deg, rgba(198, 40, 40, 0.12), transparent 58%);
+    opacity: 0;
+    transition: opacity 0.28s ease;
+  }
+  .signature-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--line-strong);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.24);
+  }
+  .signature-card:hover::before { opacity: 1; }
+  .signature-card > * { position: relative; z-index: 1; }
+  .signature-index {
+    display: inline-flex;
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    align-items: center;
+    justify-content: center;
+    background: rgba(230, 194, 122, 0.12);
+    color: var(--accent);
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.07em;
+  }
+  .signature-card h3 {
+    margin-top: 1rem;
+    font-size: 1.08rem;
+    letter-spacing: 0.03em;
+  }
+  .signature-card p {
+    margin-top: 0.7rem;
+    color: var(--muted);
+    line-height: 1.75;
+    font-size: 0.92rem;
+  }
+
+  .services {
+    background: linear-gradient(180deg, rgba(20, 17, 17, 1), rgba(14, 11, 11, 1));
+  }
+  .services-head {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .service-tabs {
+    margin-top: 1.6rem;
+    display: flex;
+    gap: 0.7rem;
+    overflow-x: auto;
+    padding-bottom: 0.3rem;
+    scrollbar-width: none;
+  }
+  .service-tabs::-webkit-scrollbar { display: none; }
+  .tab-btn {
+    flex: 0 0 auto;
+    padding: 0.8rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    background: rgba(255, 255, 255, 0.03);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease, color 0.25s ease;
+  }
+  .tab-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--line-strong);
+    color: var(--text);
+  }
+  .tab-btn.active {
+    background: linear-gradient(135deg, var(--brand), var(--brand-strong));
+    color: var(--text);
+    border-color: transparent;
+    box-shadow: 0 16px 30px rgba(143, 22, 22, 0.32);
+  }
+  .service-panel {
+    display: none;
+    margin-top: 1.5rem;
+  }
+  .service-panel.active {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.95rem;
+    min-width: 0;
+  }
+  .service-card {
+    position: relative;
+    overflow: hidden;
+    padding: 1.15rem;
+    border-radius: 20px;
+    transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+  }
+  .service-card::after {
+    content: "";
+    position: absolute;
+    inset: auto -10% -48% auto;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(230, 194, 122, 0.14), transparent 65%);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--line-strong);
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .service-card:hover::after { opacity: 1; }
+  .service-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+  .service-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, rgba(198, 40, 40, 0.16), rgba(230, 194, 122, 0.12));
+    color: var(--accent);
+    font-size: 1.2rem;
+  }
+  .service-tag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted-2);
+  }
+  .service-name {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+  }
+  .service-desc {
+    margin-top: 0.45rem;
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 0.88rem;
+  }
+
+  .gallery {
+    background: var(--bg);
+  }
+  .gallery-grid {
+    margin-top: 1.9rem;
+    display: grid;
+    gap: 0.95rem;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-flow: dense;
+    min-width: 0;
+  }
+  .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    aspect-ratio: 1;
+    border: 1px solid var(--line);
+    cursor: pointer;
+    background: var(--surface);
+  }
+  .gallery-item--wide {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 10;
+  }
+  .gallery-item--portrait {
+    aspect-ratio: 4 / 5.5;
+  }
+  .gallery-item--poster {
+    aspect-ratio: 4 / 5;
+  }
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.45s ease, filter 0.45s ease;
+  }
+  .gallery-item--poster img {
+    object-fit: contain;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
+    padding: 0.4rem;
+  }
+  .gallery-item--tall-focus img { object-position: center top; }
+  .gallery-item--bottom-focus img { object-position: center 20%; }
+  .gallery-item::after {
+    content: "View";
+    position: absolute;
+    inset: auto 1rem 1rem auto;
+    padding: 0.45rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(11, 10, 10, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: var(--text);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+  .gallery-caption {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 1rem 0.95rem 0.9rem;
+    background: linear-gradient(180deg, transparent, rgba(8, 8, 8, 0.88));
+    color: var(--text);
+    pointer-events: none;
+  }
+  .gallery-caption strong {
+    display: block;
+    font-size: 0.84rem;
+    letter-spacing: 0.05em;
+  }
+  .gallery-caption span {
+    display: block;
+    margin-top: 0.22rem;
+    color: var(--muted);
+    font-size: 0.73rem;
+    line-height: 1.55;
+  }
+  .gallery-item:hover img {
+    transform: scale(1.08);
+    filter: saturate(1.08);
+  }
+  .gallery-item:hover::after {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.2rem;
+    background: rgba(4, 4, 4, 0.92);
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img {
+    max-width: min(960px, 100%);
+    max-height: 88svh;
+    border-radius: 20px;
+    object-fit: contain;
+  }
+  .lightbox-close {
+    position: absolute;
+    top: 1.15rem;
+    right: 1.15rem;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: var(--text);
+    font-size: 1.4rem;
+  }
+
+  .reviews {
+    background: linear-gradient(180deg, rgba(20, 17, 17, 1), rgba(10, 9, 9, 1));
+  }
+  .rating-banner {
+    margin-top: 1.7rem;
+    padding: 1.1rem;
+    border-radius: 24px;
+    display: grid;
+    gap: 1rem;
+  }
+  .rating-score {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .rating-score strong {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 4rem;
+    line-height: 0.9;
+    color: var(--accent);
+  }
+  .rating-score span {
+    display: block;
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 0.9rem;
+  }
+  .rating-points {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .rating-points div {
+    padding: 0.9rem 1rem;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.65;
+  }
+  .reviews-grid {
+    margin-top: 1.6rem;
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+  .review-card {
+    padding: 1.25rem;
+    border-radius: 22px;
+    transition: transform 0.28s ease, border-color 0.28s ease;
+  }
+  .review-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--line-strong);
+  }
+  .review-stars {
+    color: var(--accent);
+    letter-spacing: 0.14em;
+    font-size: 0.9rem;
+  }
+  .review-text {
+    margin-top: 0.8rem;
+    color: var(--muted);
+    line-height: 1.85;
+    font-size: 0.9rem;
+  }
+  .review-meta {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.18rem;
+  }
+  .review-meta strong { font-size: 0.92rem; }
+  .review-meta span { color: var(--muted-2); font-size: 0.76rem; }
+
+  .booking {
+    background: var(--bg);
+  }
+  .booking-shell {
+    margin-top: 1.8rem;
+    display: grid;
+    gap: 1.4rem;
+    min-width: 0;
+  }
+  .booking-panel {
+    padding: 1.25rem;
+    border-radius: 28px;
+  }
+  .booking-aside {
+    padding: 1.3rem;
+    border-radius: 28px;
+  }
+  .booking-aside h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2rem;
+    color: var(--accent);
+  }
+  .booking-aside p {
+    margin-top: 0.7rem;
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 0.93rem;
+  }
+  .booking-list {
+    margin-top: 1.2rem;
+    display: grid;
+    gap: 0.85rem;
+  }
+  .booking-list div {
+    padding: 0.9rem 1rem;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--muted);
+    line-height: 1.65;
+    font-size: 0.88rem;
+  }
+  .form-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  .form-row {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--muted);
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 0.95rem 1rem;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    -webkit-appearance: none;
+  }
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(230, 194, 122, 0.08);
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .form-group select option {
+    background: #181515;
+    color: var(--text);
+  }
+
+  .contact {
+    background: linear-gradient(180deg, rgba(20, 17, 17, 1), rgba(11, 10, 10, 1));
+  }
+  .contact-shell {
+    margin-top: 1.8rem;
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+  .contact-grid {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+  }
+  .contact-card {
+    padding: 1.15rem;
+    border-radius: 22px;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+  }
+  .contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--line-strong);
+  }
+  .contact-label {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .contact-value {
+    margin-top: 0.55rem;
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 0.94rem;
+  }
+  .contact-value a {
+    color: var(--text);
+    transition: color 0.2s ease;
+  }
+  .contact-value a:hover { color: var(--accent); }
+  .map-wrap {
+    overflow: hidden;
+    border-radius: 28px;
+    min-height: 320px;
+    border: 1px solid var(--line);
+  }
+  .map-wrap iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    border: 0;
+  }
+
+  .cta {
+    padding-top: 0;
+  }
+  .cta-panel {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 1.6rem;
+    border-radius: 28px;
+    display: grid;
+    gap: 1rem;
+    align-items: center;
+    min-width: 0;
+    background:
+      linear-gradient(120deg, rgba(198, 40, 40, 0.24), rgba(230, 194, 122, 0.08)),
+      var(--surface-2);
+    border: 1px solid var(--line-strong);
+  }
+  .cta-panel h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2rem, 7vw, 3.3rem);
+    line-height: 1.02;
+  }
+  .cta-panel p {
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 700px;
+  }
+
+  footer {
+    padding: 2rem 1.2rem 1.6rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    background: #0a0909;
+  }
+  .footer-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    display: grid;
+    gap: 0.7rem;
+    text-align: center;
+  }
+  .footer-brand {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.6rem;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .footer-brand img {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+  .footer-text {
+    color: var(--muted-2);
+    line-height: 1.8;
+    font-size: 0.84rem;
+  }
+  .footer-text a { color: var(--accent); }
+
+  .sticky-bar {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 140;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: rgba(12, 11, 11, 0.94);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+  }
+  .sticky-bar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.28rem;
+    min-height: 70px;
+    color: var(--muted);
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .sticky-bar a:hover {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+  }
+  .sticky-bar .bar-primary {
+    background: linear-gradient(135deg, var(--wa), #169b50);
+    color: #fff;
+  }
+  .sticky-icon {
+    font-size: 1.05rem;
+    line-height: 1;
+  }
+  .float-wa {
+    display: none;
+    position: fixed;
+    right: 1.4rem;
+    bottom: 1.8rem;
+    z-index: 130;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    place-items: center;
+    background: linear-gradient(135deg, #2dde70, #1aa856);
+    color: #fff;
+    box-shadow: 0 18px 34px rgba(37, 211, 102, 0.35);
+    animation: pulseWa 2.4s infinite;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(8px); }
+  }
+  @keyframes pulseWa {
+    0%, 100% { box-shadow: 0 18px 34px rgba(37, 211, 102, 0.35); }
+    50% { box-shadow: 0 22px 42px rgba(37, 211, 102, 0.55); }
+  }
+  @keyframes heroFloat {
+    from { transform: scale(1.04) translateY(0); }
+    to { transform: scale(1.1) translateY(-10px); }
+  }
+
+  @media (min-width: 560px) {
+    .quick-strip-inner,
+    .reviews-grid,
+    .contact-grid,
+    .signature-grid { grid-template-columns: repeat(2, 1fr); }
+    .service-panel.active { grid-template-columns: repeat(2, 1fr); }
+    .form-row { grid-template-columns: repeat(2, 1fr); }
+    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    .gallery-item--wide {
+      grid-column: span 2;
+      grid-row: span 2;
+      aspect-ratio: auto;
+      min-height: 320px;
+    }
+  }
+
+  @media (max-width: 559px) {
+    .logo-copy {
+      font-size: 0.82rem;
+      letter-spacing: 0.1em;
+    }
+    .logo-copy span {
+      font-size: 0.62rem;
+      letter-spacing: 0.14em;
+    }
+    .chip {
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+      padding: 0.5rem 0.8rem;
+    }
+    .hero-actions a,
+    .header-cta,
+    .hero-primary,
+    .hero-secondary,
+    .form-button,
+    .cta-button {
+      max-width: 100%;
+      text-align: center;
+    }
+  }
+
+  @media (min-width: 768px) {
+    body { padding-bottom: 0; }
+    section { padding: 5.6rem 2rem; }
+    .desktop-nav { display: flex; }
+    .header-cta { display: inline-flex; }
+    .mobile-toggle,
+    .mobile-menu,
+    .sticky-bar { display: none; }
+    .hero { padding: 8.5rem 2rem 4rem; }
+    .hero-inner { grid-template-columns: minmax(0, 1fr) 360px; }
+    .hero-card { justify-self: end; }
+    .quick-strip-inner { grid-template-columns: repeat(4, 1fr); padding: 1.15rem; }
+    .about-grid,
+    .booking-shell,
+    .contact-shell,
+    .cta-panel { grid-template-columns: 1.05fr 0.95fr; }
+    .signature-grid { grid-template-columns: repeat(4, 1fr); }
+    .service-panel.active { grid-template-columns: repeat(3, 1fr); }
+    .reviews-grid { grid-template-columns: repeat(4, 1fr); }
+    .rating-banner { grid-template-columns: 0.9fr 1.1fr; align-items: center; }
+    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    .float-wa { display: grid; }
+    .footer-inner { text-align: left; }
+    .footer-brand { justify-content: flex-start; }
+  }
+
+  @media (min-width: 1024px) {
+    .gallery-grid { grid-template-columns: repeat(6, 1fr); }
+    .gallery-item--wide {
+      min-height: 360px;
+    }
+    .gallery-item--poster {
+      grid-column: span 1;
+      grid-row: span 2;
+      aspect-ratio: auto;
+      min-height: 360px;
+    }
+    .service-panel.active { grid-template-columns: repeat(4, 1fr); }
+    .about-grid { gap: 4rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="header-inner">
+    <a class="logo" href="#home" aria-label="Jawed Habib Shadnagar home">
+      <div class="logo-mark"><img src="logo.png" alt="Jawed Habib logo"></div>
+      <div class="logo-copy">
+        Jawed Habib
+        <span>Shadnagar Salon</span>
+      </div>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#signature">Experience</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#booking" class="header-cta">Book Now</a>
+      <button class="mobile-toggle" id="mobile-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-panel glass">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#signature">Experience</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#booking">Book</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="chip">4.6 Rating • 507+ Reviews • Open Daily</div>
+      <h1 class="hero-title">Premium Hair, Beauty <span>and Bridal Styling</span> in Shadnagar</h1>
+      <p class="hero-text">
+        Jawed Habib Salon delivers polished cuts, radiant skin services, bridal makeup and grooming in a space designed to feel refined, hygienic and welcoming from the first consultation to the final look.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="hero-primary" onclick="openWA(); return false;">Book on WhatsApp</a>
+        <a href="#services" class="hero-secondary">Explore Services</a>
+      </div>
+    </div>
+
+    <aside class="hero-card glass">
+      <h3>Why Clients Return</h3>
+      <p>Professional finishing, premium product care and a consistent salon experience for hair, skin and special occasion styling.</p>
+      <div class="hero-card-grid">
+        <div class="hero-stat">
+          <strong>4.6</strong>
+          <span>Google Rating</span>
+        </div>
+        <div class="hero-stat">
+          <strong>507+</strong>
+          <span>Reviews</span>
+        </div>
+        <div class="hero-stat">
+          <strong>9 PM</strong>
+          <span>Open Till</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <div class="scroll-cue">Scroll</div>
+</section>
+
+<div class="quick-strip">
+  <div class="quick-strip-inner glass reveal">
+    <div class="quick-card">
+      <strong>Daily Hours</strong>
+      <span>Open Monday to Sunday, 9:00 AM to 9:00 PM for easy walk-ins and bookings.</span>
+    </div>
+    <div class="quick-card">
+      <strong>Salon Standard</strong>
+      <span>Structured consultation, clean tools, premium products and client-first service.</span>
+    </div>
+    <div class="quick-card">
+      <strong>Specialties</strong>
+      <span>Hair transformations, advanced facials, bridal makeup and grooming packages.</span>
+    </div>
+    <div class="quick-card">
+      <strong>Fast Booking</strong>
+      <span>Direct WhatsApp booking with your preferred service, date and time in seconds.</span>
+    </div>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="section-inner about-grid">
+    <div class="about-visual reveal">
+      <div class="about-image">
+        <img src="about-salon.jpg" alt="Interior of Jawed Habib salon in Shadnagar" loading="lazy">
+      </div>
+      <div class="about-badge glass">
+        <strong>Official salon feel, local trust.</strong>
+        <span>Designed for clients who want reliable service, modern styling and a polished result every time.</span>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="eyebrow">About The Salon</div>
+      <h2 class="section-title">Your Style. <span>Handled Professionally.</span></h2>
+      <p class="section-copy">
+        Jawed Habib Salon in Shadnagar brings a premium salon atmosphere to everyday grooming and special occasions. From haircut precision and smoothening to facials and bridal makeup, the focus stays on comfort, hygiene and quality finishing.
+      </p>
+
+      <div class="about-points">
+        <div class="about-point">
+          <div class="about-point-icon">01</div>
+          <div>
+            <strong>Consultation-led service</strong>
+            <span>Every appointment starts with understanding the look, finish and maintenance level that suits the client.</span>
+          </div>
+        </div>
+        <div class="about-point">
+          <div class="about-point-icon">02</div>
+          <div>
+            <strong>Clean, premium presentation</strong>
+            <span>A richer brand palette, stronger visual structure and a more trustworthy online experience now match the salon positioning.</span>
+          </div>
+        </div>
+        <div class="about-point">
+          <div class="about-point-icon">03</div>
+          <div>
+            <strong>Built for mobile discovery</strong>
+            <span>The layout now stacks better on phones, keeps actions close and makes browsing the service list much easier.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="signature" id="signature">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">Signature Experience</div>
+      <h2 class="section-title">More Than A Visit. <span>A Complete Salon Experience.</span></h2>
+      <p class="section-copy">
+        This section helps the website feel more official and premium by showing how the salon works, not just what it offers.
+      </p>
+    </div>
+
+    <div class="signature-grid">
+      <article class="signature-card glass reveal">
+        <div class="signature-index">01</div>
+        <h3>Consultation First</h3>
+        <p>Face shape, hair texture, skin concerns and event styling needs are understood before the service begins.</p>
+      </article>
+      <article class="signature-card glass reveal">
+        <div class="signature-index">02</div>
+        <h3>Premium Product Flow</h3>
+        <p>Services are positioned around quality care, not rushed delivery, which supports a more professional brand image.</p>
+      </article>
+      <article class="signature-card glass reveal">
+        <div class="signature-index">03</div>
+        <h3>Hygiene & Comfort</h3>
+        <p>Structured workstations, clean tools and a calm environment build the trust clients expect from an official salon website.</p>
+      </article>
+      <article class="signature-card glass reveal">
+        <div class="signature-index">04</div>
+        <h3>Camera-Ready Finish</h3>
+        <p>Hair, makeup and grooming are presented as polished final looks ideal for weddings, events and everyday confidence.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="services-head reveal">
+      <div>
+        <div class="eyebrow">What We Offer</div>
+        <h2 class="section-title">Services With <span>Clear Structure</span></h2>
+        <p class="section-copy">The services section now feels easier to browse on mobile and more premium on desktop, while keeping every category simple to scan.</p>
+      </div>
+    </div>
+
+    <div class="service-tabs" role="tablist" aria-label="Service categories">
+      <button class="tab-btn active" data-tab="hair" type="button">Hair</button>
+      <button class="tab-btn" data-tab="skin" type="button">Skin</button>
+      <button class="tab-btn" data-tab="makeup" type="button">Makeup</button>
+      <button class="tab-btn" data-tab="grooming" type="button">Grooming</button>
+    </div>
+
+    <div id="tab-hair" class="service-panel active">
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">✂</div><div class="service-tag">Hair</div></div><h3 class="service-name">Haircut & Styling</h3><p class="service-desc">Precision cuts and styling tailored to everyday wear, events and personality.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">S</div><div class="service-tag">Hair</div></div><h3 class="service-name">Hair Spa</h3><p class="service-desc">Deep nourishment for repair, softness and a healthier scalp-to-length finish.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">C</div><div class="service-tag">Hair</div></div><h3 class="service-name">Hair Colour</h3><p class="service-desc">Global colour, highlights and fashion tones with richer salon-grade finishing.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">K</div><div class="service-tag">Hair</div></div><h3 class="service-name">Keratin Treatment</h3><p class="service-desc">A smoother, more manageable result for frizz control and polished shine.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">M</div><div class="service-tag">Hair</div></div><h3 class="service-name">Smoothening</h3><p class="service-desc">Silky straight texture with a soft natural movement and long-lasting finish.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">L</div><div class="service-tag">Hair</div></div><h3 class="service-name">Straightening</h3><p class="service-desc">Classic sleek results for clients who want more defined smooth structure.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">B</div><div class="service-tag">Hair</div></div><h3 class="service-name">Beard Design</h3><p class="service-desc">Sharper lines, refined shaping and a cleaner, more intentional look.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">P</div><div class="service-tag">Hair</div></div><h3 class="service-name">Hair Perming</h3><p class="service-desc">Soft waves and textured volume designed to suit different face shapes.</p></article>
+    </div>
+
+    <div id="tab-skin" class="service-panel">
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">F</div><div class="service-tag">Skin</div></div><h3 class="service-name">Facials</h3><p class="service-desc">Glow-focused facials chosen for hydration, brightness and skin comfort.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">A</div><div class="service-tag">Skin</div></div><h3 class="service-name">Acne Treatment</h3><p class="service-desc">Targeted care to calm skin, support healing and improve overall texture.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">D</div><div class="service-tag">Skin</div></div><h3 class="service-name">D-Tan Cleanup</h3><p class="service-desc">A brighter, refreshed finish for clients exposed to sun and pollution.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">T</div><div class="service-tag">Skin</div></div><h3 class="service-name">Tan Removal</h3><p class="service-desc">Face and body de-tan care to restore a cleaner and more even appearance.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">P</div><div class="service-tag">Skin</div></div><h3 class="service-name">Skin Polishing</h3><p class="service-desc">Smooth exfoliation and radiance support for a refined final look.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">H</div><div class="service-tag">Skin</div></div><h3 class="service-name">Hydra Facial</h3><p class="service-desc">Advanced hydration that leaves the skin looking plump, clean and luminous.</p></article>
+    </div>
+
+    <div id="tab-makeup" class="service-panel">
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">B</div><div class="service-tag">Makeup</div></div><h3 class="service-name">Bridal Makeup</h3><p class="service-desc">Wedding-ready looks with a polished finish built for long events and photos.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">G</div><div class="service-tag">Makeup</div></div><h3 class="service-name">Party Makeup</h3><p class="service-desc">Soft glam to bold event styling designed around outfit, lighting and occasion.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">R</div><div class="service-tag">Makeup</div></div><h3 class="service-name">Groom Package</h3><p class="service-desc">Pre-event grooming that keeps the groom fresh, camera-ready and confident.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">E</div><div class="service-tag">Makeup</div></div><h3 class="service-name">Engagement Look</h3><p class="service-desc">A balanced look for ceremonies that needs elegance without overdoing it.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">S</div><div class="service-tag">Makeup</div></div><h3 class="service-name">Photoshoot Makeup</h3><p class="service-desc">Makeup finishing adjusted for flash, camera detail and longer wear.</p></article>
+    </div>
+
+    <div id="tab-grooming" class="service-panel">
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">W</div><div class="service-tag">Grooming</div></div><h3 class="service-name">Waxing</h3><p class="service-desc">Body and facial waxing with a cleaner, smoother and more comfortable finish.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">T</div><div class="service-tag">Grooming</div></div><h3 class="service-name">Threading</h3><p class="service-desc">Well-defined brows and facial threading with precision and symmetry.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">N</div><div class="service-tag">Grooming</div></div><h3 class="service-name">Manicure</h3><p class="service-desc">Nail and hand grooming that feels neat, polished and client-ready.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">P</div><div class="service-tag">Grooming</div></div><h3 class="service-name">Pedicure</h3><p class="service-desc">Foot care and finishing that improves both comfort and appearance.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">H</div><div class="service-tag">Grooming</div></div><h3 class="service-name">Head Massage</h3><p class="service-desc">Relaxation and scalp care in a treatment that feels restorative and premium.</p></article>
+      <article class="service-card glass reveal"><div class="service-card-top"><div class="service-icon">M</div><div class="service-tag">Grooming</div></div><h3 class="service-name">Body Massage</h3><p class="service-desc">A calming service for clients who want relaxation with a professional touch.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">Salon Showcase</div>
+      <h2 class="section-title">A More Visual, <span>Premium Gallery</span></h2>
+      <p class="section-copy">Replace these files with your real salon images and the page will instantly feel more authentic and official.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-item--wide reveal" onclick="openLightbox(this)">
+        <img src="gallery-2.jpg" alt="Hair color and styling result" loading="lazy">
+        <div class="gallery-caption"><strong>Hair Colour Finish</strong><span>Real result styling presented as a premium transformation visual.</span></div>
+      </div>
+      <div class="gallery-item gallery-item--portrait gallery-item--bottom-focus reveal" onclick="openLightbox(this)">
+        <img src="gallery-1.jpg" alt="Nail art service result" loading="lazy">
+        <div class="gallery-caption"><strong>Nail Detailing</strong><span>Close-up beauty work that adds range to the salon service showcase.</span></div>
+      </div>
+      <div class="gallery-item gallery-item--portrait gallery-item--tall-focus reveal" onclick="openLightbox(this)">
+        <img src="gallery-3.jpg" alt="Haircut service for child client" loading="lazy">
+        <div class="gallery-caption"><strong>In-Salon Service</strong><span>Real client moments make the gallery feel more trustworthy and local.</span></div>
+      </div>
+      <div class="gallery-item gallery-item--poster reveal" onclick="openLightbox(this)">
+        <img src="gallery-4.jpg" alt="Bridal package promotion" loading="lazy">
+        <div class="gallery-caption"><strong>Bridal Package</strong><span>Promotional creative highlighting wedding and occasion bookings.</span></div>
+      </div>
+      <div class="gallery-item gallery-item--poster reveal" onclick="openLightbox(this)">
+        <img src="gallery-5.jpg" alt="Pedicure promotional creative" loading="lazy">
+        <div class="gallery-caption"><strong>Pedicure Promotion</strong><span>Service marketing creatives help the site feel active and business-ready.</span></div>
+      </div>
+      <div class="gallery-item gallery-item--portrait gallery-item--tall-focus reveal" onclick="openLightbox(this)">
+        <img src="gallery-6.jpg" alt="Kids haircut service at salon" loading="lazy">
+        <div class="gallery-caption"><strong>Family Friendly Service</strong><span>Shows the salon experience in a personal, approachable way.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" type="button" aria-label="Close gallery">×</button>
+  <img id="lightbox-img" src="" alt="Expanded gallery image">
+</div>
+
+<section class="reviews" id="reviews">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">Client Trust</div>
+      <h2 class="section-title">Reviews That Build <span>Instant Confidence</span></h2>
+      <p class="section-copy">The layout now presents reviews in a cleaner, richer way so the social proof feels stronger.</p>
+    </div>
+
+    <div class="rating-banner glass reveal">
+      <div class="rating-score">
+        <strong>4.6</strong>
+        <span>Excellent Google rating backed by 507+ client reviews and repeat visits from Shadnagar customers.</span>
+      </div>
+      <div class="rating-points">
+        <div>Clients regularly mention modern ambience, professional finishing and strong bridal service quality.</div>
+        <div>The refreshed layout gives these testimonials more importance instead of letting them feel like a small slider.</div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="review-card glass reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best salon in Shadnagar. The team is skilled, the service is neat and the hair spa plus keratin result felt truly premium.</p>
+        <div class="review-meta"><strong>Priya Reddy</strong><span>Google Review</span></div>
+      </article>
+      <article class="review-card glass reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Bridal makeup turned out flawless. The team understood the look clearly and delivered a very polished finish.</p>
+        <div class="review-meta"><strong>Sneha Lakshmi</strong><span>Google Review</span></div>
+      </article>
+      <article class="review-card glass reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Great haircut and beard shaping every time. Friendly staff, clean setup and a consistently professional experience.</p>
+        <div class="review-meta"><strong>Rahul Sharma</strong><span>Google Review</span></div>
+      </article>
+      <article class="review-card glass reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">The facial results were excellent and the pricing felt fair for the quality. This became my regular salon very quickly.</p>
+        <div class="review-meta"><strong>Kavitha Nair</strong><span>Google Review</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">Easy Appointments</div>
+      <h2 class="section-title">Book In A Few <span>Simple Steps</span></h2>
+      <p class="section-copy">The booking area has been split into a cleaner two-column layout so it feels more structured and easier to use on mobile.</p>
+    </div>
+
+    <div class="booking-shell">
+      <div class="booking-panel glass reveal">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="b-name">Your Name</label>
+            <input type="text" id="b-name" placeholder="Enter your full name">
+          </div>
+          <div class="form-group">
+            <label for="b-service">Select Service</label>
+            <select id="b-service">
+              <option value="">Choose a service</option>
+              <optgroup label="Hair">
+                <option>Haircut & Styling</option>
+                <option>Hair Spa</option>
+                <option>Hair Colour</option>
+                <option>Keratin Treatment</option>
+                <option>Smoothening</option>
+                <option>Straightening</option>
+                <option>Beard Design</option>
+                <option>Hair Perming</option>
+              </optgroup>
+              <optgroup label="Skin">
+                <option>Facials</option>
+                <option>Acne Treatment</option>
+                <option>D-Tan Cleanup</option>
+                <option>Tan Removal</option>
+                <option>Skin Polishing</option>
+                <option>Hydra Facial</option>
+              </optgroup>
+              <optgroup label="Makeup">
+                <option>Bridal Makeup</option>
+                <option>Party Makeup</option>
+                <option>Groom Package</option>
+                <option>Engagement Look</option>
+                <option>Photoshoot Makeup</option>
+              </optgroup>
+              <optgroup label="Grooming">
+                <option>Waxing</option>
+                <option>Threading</option>
+                <option>Manicure</option>
+                <option>Pedicure</option>
+                <option>Head Massage</option>
+                <option>Body Massage</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="b-date">Preferred Date</label>
+              <input type="date" id="b-date">
+            </div>
+            <div class="form-group">
+              <label for="b-time">Preferred Time</label>
+              <input type="time" id="b-time" min="09:00" max="21:00">
+            </div>
+          </div>
+          <button class="form-button" type="button" onclick="bookViaWhatsApp()">Book via WhatsApp</button>
+        </div>
+      </div>
+
+      <aside class="booking-aside glass reveal">
+        <h3>Fast confirmation, less friction.</h3>
+        <p>Instead of forcing a long form, the booking flow opens WhatsApp with the service details already prepared. That keeps enquiry conversion high, especially on mobile.</p>
+        <div class="booking-list">
+          <div>Choose the service category and send your preferred date and time directly.</div>
+          <div>Use this section for regular bookings, bridal enquiries and pre-event grooming appointments.</div>
+          <div>For best conversion, keep WhatsApp responsive and add your salon images listed below.</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="reveal">
+      <div class="eyebrow">Contact & Location</div>
+      <h2 class="section-title">Everything Clients Need, <span>Easy To Find</span></h2>
+      <p class="section-copy">Address, call, WhatsApp and map access are now grouped more cleanly for a stronger official business presentation.</p>
+    </div>
+
+    <div class="contact-shell">
+      <div class="contact-grid">
+        <article class="contact-card glass reveal">
+          <div class="contact-label">Address</div>
+          <div class="contact-value">Pargi Road, above Reliance Smart Point,<br>Shadnagar, Telangana 509216</div>
+        </article>
+        <article class="contact-card glass reveal">
+          <div class="contact-label">Phone</div>
+          <div class="contact-value"><a href="tel:+919121310662">+91 91213 10662</a></div>
+        </article>
+        <article class="contact-card glass reveal">
+          <div class="contact-label">WhatsApp</div>
+          <div class="contact-value"><a href="https://wa.me/919121310662" target="_blank" rel="noopener">Message Directly</a></div>
+        </article>
+        <article class="contact-card glass reveal">
+          <div class="contact-label">Working Hours</div>
+          <div class="contact-value">Monday to Sunday<br>9:00 AM to 9:00 PM</div>
+        </article>
+      </div>
+
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps?q=Pargi%20Road%2C%20above%20Reliance%20Smart%20Point%2C%20Shadnagar%2C%20Telangana%20509216&z=17&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+          title="Jawed Habib Shadnagar location map">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cta-panel reveal">
+    <div>
+      <h2>Ready to make the site feel fully authentic?</h2>
+      <p>Once you paste the real salon images into this folder using the filenames below, the design will feel much more premium and client-ready.</p>
+    </div>
+    <div>
+      <a href="#" class="cta-button" onclick="openWA(); return false;">Start Booking Enquiries</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><img src="logo.png" alt="Jawed Habib logo">Jawed Habib - Shadnagar</div>
+    <p class="footer-text">Premium hair, beauty and makeup salon in Shadnagar with direct WhatsApp booking and client-first service.</p>
+    <p class="footer-text">Pargi Road, above Reliance Smart Point, Shadnagar, Telangana 509216 • <a href="tel:+919121310662">+91 91213 10662</a></p>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a href="tel:+919121310662">
+    <span class="sticky-icon">📞</span>
+    <span>Call</span>
+  </a>
+  <a href="https://wa.me/919121310662" target="_blank" rel="noopener" class="bar-primary">
+    <span class="sticky-icon">💬</span>
+    <span>WhatsApp</span>
+  </a>
+  <a href="https://maps.app.goo.gl/znN5xyt4D7VNcKzw6" target="_blank" rel="noopener">
+    <span class="sticky-icon">📍</span>
+    <span>Map</span>
+  </a>
+</div>
+
+<a href="https://wa.me/919121310662" target="_blank" rel="noopener" class="float-wa" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+  const header = document.getElementById("header");
+  const mobileToggle = document.getElementById("mobile-toggle");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  function setHeaderState() {
+    header.classList.toggle("scrolled", window.scrollY > 24);
+  }
+
+  function closeMobileMenu() {
+    mobileMenu.classList.remove("open");
+    mobileToggle.classList.remove("active");
+    mobileToggle.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+  }
+
+  function openMobileMenu() {
+    mobileMenu.classList.add("open");
+    mobileToggle.classList.add("active");
+    mobileToggle.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+  }
+
+  setHeaderState();
+  window.addEventListener("scroll", setHeaderState, { passive: true });
+
+  mobileToggle.addEventListener("click", () => {
+    if (mobileMenu.classList.contains("open")) {
+      closeMobileMenu();
+    } else {
+      openMobileMenu();
+    }
+  });
+
+  document.querySelectorAll(".mobile-nav a").forEach((link) => {
+    link.addEventListener("click", closeMobileMenu);
+  });
+
+  document.querySelectorAll(".tab-btn").forEach((button) => {
+    button.addEventListener("click", () => {
+      const tab = button.dataset.tab;
+      document.querySelectorAll(".tab-btn").forEach((btn) => btn.classList.remove("active"));
+      document.querySelectorAll(".service-panel").forEach((panel) => panel.classList.remove("active"));
+      button.classList.add("active");
+      document.getElementById("tab-" + tab).classList.add("active");
+    });
+  });
+
+  function openWA() {
+    window.open("https://wa.me/919121310662?text=Hi%2C%20I%20want%20to%20book%20an%20appointment.", "_blank");
+  }
+
+  function bookViaWhatsApp() {
+    const name = document.getElementById("b-name").value.trim();
+    const service = document.getElementById("b-service").value;
+    const date = document.getElementById("b-date").value;
+    const time = document.getElementById("b-time").value;
+
+    if (!name || !service) {
+      alert("Please enter your name and choose a service.");
+      return;
+    }
+
+    let dateText = "Flexible";
+    if (date) {
+      dateText = new Date(date + "T00:00:00").toLocaleDateString("en-IN", {
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+      });
+    }
+
+    let timeText = "Flexible";
+    if (time) {
+      const [hours, minutes] = time.split(":").map(Number);
+      const period = hours >= 12 ? "PM" : "AM";
+      const formattedHour = hours % 12 || 12;
+      timeText = formattedHour + ":" + String(minutes).padStart(2, "0") + " " + period;
+    }
+
+    const message = [
+      "Hi, I want to book an appointment.",
+      "Name: " + name,
+      "Service: " + service,
+      "Date: " + dateText,
+      "Time: " + timeText
+    ].join("\n");
+
+    window.open("https://wa.me/919121310662?text=" + encodeURIComponent(message), "_blank");
+  }
+
+  function openLightbox(element) {
+    const image = element.querySelector("img");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightbox-img");
+    lightboxImage.src = image.src;
+    lightboxImage.alt = image.alt;
+    lightbox.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    document.getElementById("lightbox").classList.remove("open");
+    document.body.style.overflow = mobileMenu.classList.contains("open") ? "hidden" : "";
+  }
+
+  document.querySelector(".lightbox-close").addEventListener("click", (event) => {
+    event.stopPropagation();
+    closeLightbox();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeLightbox();
+      closeMobileMenu();
+    }
+  });
+
+  const reveals = document.querySelectorAll(".reveal");
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.14 });
+
+  reveals.forEach((item) => revealObserver.observe(item));
+
+  const dateInput = document.getElementById("b-date");
+  if (dateInput) {
+    const today = new Date().toISOString().split("T")[0];
+    dateInput.min = today;
+  }
+</script>
+</body>
+</html>
